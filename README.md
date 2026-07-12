@@ -1,4 +1,4 @@
-# NEXMEXBackend
+# NEXMEX Backend
 
 Backend repository for **AssetFlow**, providing secure REST APIs, authentication, asset management, database integration, real-time updates via WebSockets, and core business logic for the application.
 
